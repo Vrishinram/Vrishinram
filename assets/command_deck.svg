@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="SOC Command Deck — Live Terminal and Threat Radar">
+  <defs>
+    <linearGradient id="cdBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A16"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </linearGradient>
+    <linearGradient id="cdBorder1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="cdBorder2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="radarWedge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#00FF88" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT: Live Cyber Terminal (x=1..749) -->
+  <rect x="1" y="1" width="748" height="246" rx="18" fill="url(#cdBg)" stroke="url(#cdBorder1)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="748" height="38" rx="18" fill="#0A1428" fill-opacity="0.9"/>
+  <rect x="1" y="21" width="748" height="18" fill="#0A1428" fill-opacity="0.9"/>
+  <line x1="1" y1="39" x2="749" y2="39" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5.5" fill="#FF5F56"/>
+  <circle cx="42" cy="20" r="5.5" fill="#FFBD2E"/>
+  <circle cx="60" cy="20" r="5.5" fill="#27C93F"/>
+  <text x="84" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#94A3B8">vrishin@node-01: ~/cyber-profile</text>
+  <circle cx="640" cy="20" r="3.5" fill="#00FF88">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="651" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" letter-spacing="1.2" fill="#00FF88">ENCRYPTED</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.6">
+    <text x="26" y="68"><tspan fill="#00FF88">$</tspan> <tspan fill="#E2E8F0">whoami --telemetry</tspan></text>
+    <text y="96"><tspan x="26" fill="#00D4FF">ROLE</tspan><tspan x="106" fill="#64748B">::</tspan><tspan x="132" fill="#F1F5F9">Cybersecurity Analyst · AI Security · Bare-Metal Systems</tspan></text>
+    <text y="122"><tspan x="26" fill="#FF8C5A">FLAGSHIP</tspan><tspan x="106" fill="#64748B">::</tspan><tspan x="132" fill="#F1F5F9">CrabOS v1.0 (210 KB Rust OS) · Cybersicker (Agentic SOC)</tspan></text>
+    <text y="148"><tspan x="26" fill="#00FF88">RESEARCH</tspan><tspan x="106" fill="#64748B">::</tspan><tspan x="132" fill="#F1F5F9">First-Author IoT IDS Paper — IJNRD IF 8.76 (98.31% acc)</tspan></text>
+    <text y="174"><tspan x="26" fill="#818CF8">HONORS</tspan><tspan x="106" fill="#64748B">::</tspan><tspan x="132" fill="#F1F5F9">1st @ IIT Madras Ethical Hacking · NEXUS '26 Lead Judge</tspan></text>
+    <text y="200"><tspan x="26" fill="#38BDF8">CERTS</tspan><tspan x="106" fill="#64748B">::</tspan><tspan x="132" fill="#F1F5F9">ISO/IEC 27001:2022 LA · CLLMSE · COFPS · CCEP</tspan></text>
+    <text x="26" y="226"><tspan fill="#00FF88">$</tspan> <tspan fill="#94A3B8">status --ready</tspan> <tspan fill="#00FF88">ONLINE</tspan></text>
+    <rect x="206" y="213" width="9" height="15" rx="1.5" fill="#00FF88">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- RIGHT: Live SOC Radar & Metric Bars (x=769..1199) -->
+  <rect x="769" y="1" width="430" height="246" rx="18" fill="url(#cdBg)" stroke="url(#cdBorder2)" stroke-width="1.5"/>
+  <rect x="769" y="1" width="430" height="38" rx="18" fill="#0A1428" fill-opacity="0.9"/>
+  <rect x="769" y="21" width="430" height="18" fill="#0A1428" fill-opacity="0.9"/>
+  <line x1="769" y1="39" x2="1199" y2="39" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="792" cy="20" r="3.5" fill="#00D4FF">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="804" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" letter-spacing="1.4" fill="#00D4FF">SOC RADAR // LIVE METRICS</text>
+
+  <!-- Rotating 360° Threat Radar -->
+  <g transform="translate(866, 144)">
+    <circle r="76" fill="#04101A" stroke="#00FF88" stroke-opacity="0.38" stroke-width="1.4"/>
+    <circle r="52" fill="none" stroke="#00D4FF" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle r="27" fill="none" stroke="#00FF88" stroke-opacity="0.26" stroke-width="1"/>
+    <line x1="-76" y1="0" x2="76" y2="0" stroke="#00FF88" stroke-opacity="0.18" stroke-width="1"/>
+    <line x1="0" y1="-76" x2="0" y2="76" stroke="#00FF88" stroke-opacity="0.18" stroke-width="1"/>
+    <path d="M0 0 L54 -53 A76 76 0 0 0 0 -76 Z" fill="url(#radarWedge)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.2s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="0" cy="0" r="3.2" fill="#FFFFFF"/>
+    <!-- Pulsing signal blips -->
+    <circle cx="28" cy="-32" r="3.5" fill="#00FF88">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-38" cy="22" r="3" fill="#00D4FF">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="18" cy="40" r="3" fill="#FF5733">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Live Telemetry Bars -->
+  <g>
+    <text x="974" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#94A3B8">IDS ACCURACY</text>
+    <text x="1172" y="100" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#00FF88">98.31%</text>
+    <rect x="974" y="107" width="198" height="8" rx="4" fill="#0F172A"/>
+    <rect x="974" y="107" width="194" height="8" rx="4" fill="#00FF88" fill-opacity="0.88">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="974" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#94A3B8">FP REDUCTION</text>
+    <text x="1172" y="136" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#00D4FF">60.0%+</text>
+    <rect x="974" y="143" width="198" height="8" rx="4" fill="#0F172A"/>
+    <rect x="974" y="143" width="142" height="8" rx="4" fill="#00D4FF" fill-opacity="0.88">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="974" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#94A3B8">INTERNSHIPS</text>
+    <text x="1172" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#818CF8">5 ROLES</text>
+    <rect x="974" y="179" width="198" height="8" rx="4" fill="#0F172A"/>
+    <rect x="974" y="179" width="178" height="8" rx="4" fill="#818CF8" fill-opacity="0.88">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="974" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#94A3B8">CRABOS KERNEL</text>
+    <text x="1172" y="208" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#FF5733">210 KB</text>
+    <rect x="974" y="215" width="198" height="8" rx="4" fill="#0F172A"/>
+    <rect x="974" y="215" width="166" height="8" rx="4" fill="#FF5733" fill-opacity="0.88">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/header.svg" width="100%" alt="Vrishin Ram K — Futuristic Cyber-Command Header"/>
+<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/header.svg" width="100%" alt="Vrishin Ram K — Futuristic Cyber-Command Hero HUD"/>
 
 <br/>
 
@@ -21,15 +21,15 @@
 
 <img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/divider.svg" width="100%" alt=""/>
 
-## ⚡ 01 // System Identity
+## ⚡ 01 // Cyber Command Deck
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/command_deck.svg" width="100%" alt="Live Encrypted Terminal & Rotating SOC Radar"/>
 
-| 🛡️ Internships | 🏆 National Win | 📄 Research Impact | 🚀 Open Source |
-| :---: | :---: | :---: | :---: |
-| **5 Industry Roles**<br/><sub>SOC · AI Security · IR</sub> | **1st @ IIT Madras**<br/><sub>Ethical Hacking Hackathon</sub> | **IJNRD IF 8.76**<br/><sub>98.31% BoT-IoT Accuracy</sub> | **24+ Live Repos**<br/><sub>OS · AI Security · Full-Stack</sub> |
+<br/>
 
-</div>
+<details>
+<summary><b>🧬 Inspect Full Python Identity Object (<code>class VrishinRamK</code>)</b></summary>
+<br/>
 
 ```python
 class VrishinRamK:
@@ -50,93 +50,17 @@ class VrishinRamK:
             "Event Organizer & Lead Judge — NEXUS '26 National Technical Fest",
             "Lead Coordinator — Cyber Aura '25",
         ]
-        self.focus = [
-            "SOC Analysis, Alert Triage & Incident Response",
-            "LLM Security, Red Teaming & Jailbreak Mitigation",
-            "Agentic AI Security Architectures & Reasoning Pipelines",
-            "Bare-Metal OS Development (Rust #![no_std], x86_64)",
-            "Network Traffic Analysis & Packet Forensics (Wireshark, Splunk)",
-        ]
-
-    def current_mission(self):
-        return [
-            "Scale Cybersicker for real-time SOC operations mapped to MITRE ATT&CK & NIST CSF 2.0",
-            "Deploy resilient AI agent pipelines hardened against prompt injection & drift",
-            "Push low-level security & OS engineering with CrabOS v1.0",
-        ]
 ```
 
-<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/divider.svg" width="100%" alt=""/>
-
-## 🛡️ 02 // Tactical Domains
-
-<div align="center">
-
-| 🔵 Blue Teaming &amp; SOC | 🤖 AI Security &amp; Red Teaming | 🦀 Systems &amp; OS Engineering |
-| :---: | :---: | :---: |
-| Splunk SIEM · Wireshark · Alert Triage | LLM Security · Red Teaming · Jailbreak Defense | Rust `#![no_std]` · x86_64 · ELF64 · FAT32 |
-
-| 🔍 Digital Forensics &amp; IR | 🌐 Ethical Hacking &amp; Recon | 📋 GRC &amp; ICS/SCADA Defense |
-| :---: | :---: | :---: |
-| Autopsy · Packet Analysis · Evidence Preservation | Nmap · Pen Testing · CTFs · Attack Simulation | MITRE ATT&amp;CK · NIST CSF 2.0 · ISO 27001 · DAI |
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/divider.svg" width="100%" alt=""/>
-
-## 💼 03 // Field Operations
-
-<details open>
-<summary><b>🛡️ Cybersecurity Intern — DG Interns Hub</b> <code>Remote | Aug 2026 – Present</code></summary>
-<br/>
-
-- Analysed network traffic with <b>Wireshark deep packet capture</b>, dissecting DNS resolution, TCP handshakes, and TLS 1.3 sessions across <b>1,400+ packets</b>.
-- Performed reconnaissance and service enumeration via <b>Nmap</b>, fingerprinting operating systems and vulnerable legacy services on live endpoints.
-- Modeled <b>Layer 2/3 attack vectors</b> (ARP poisoning, TCP SYN flood DoS) and engineered defensive controls including Dynamic ARP Inspection (DAI) and 802.1X.
-
-</details>
-
-<details open>
-<summary><b>🤖 AI Fluency Intern — FlyRank Corp. (FlyRank.ai)</b> <code>Remote | Jul 2026 – Sep 2026</code></summary>
-<br/>
-
-- Developed and evaluated <b>agentic AI workflows</b>, LLM prompt architectures, and autonomous reasoning pipelines.
-- Designed benchmark suites and safety evaluations testing generative AI systems against <b>hallucination, prompt injection, and output drift</b>.
-
-</details>
-
-<details>
-<summary><b>🔐 Cybersecurity Intern — Virtual Works Lab (by Emogi)</b> <code>Remote | May 2026 – Jun 2026</code></summary>
-<br/>
-
-- Built <b>BruteShield</b>, a login-attempt control system enforcing progressive account lockout and real-time suspicious-IP flagging to block credential-stuffing attacks.
-- Hardened file security with an obfuscation/access-control utility using <b>layered XOR encryption</b> and role-based permissions across 3+ asset categories.
-- Shipped a <b>multi-threaded port scanner</b> covering a full Class-C subnet in under 30 seconds, cutting manual recon time by 70%.
-- Trained an <b>NLP email-threat classifier</b> (Random Forest + TF-IDF) on 10,000+ samples across 5 attack categories, achieving <b>92%+ precision</b>.
-
-</details>
-
-<details>
-<summary><b>⚡ Cybersecurity Intern — Thiranex</b> <code>Hybrid | Apr 2026 – May 2026</code></summary>
-<br/>
-
-- Authored 3+ Python security automation scripts replicating real-world attacks (credential spraying, privilege escalation, port exploitation), cutting manual detection effort by 40%.
-- Prototyped a log-analysis security agent correlating events across 5+ log sources to reduce mean-time-to-detect for critical anomalies.
-
-</details>
-
-<details>
-<summary><b>🔍 Cybersecurity Analyst Intern — Vetri Technologies</b> <code>Onsite | Dec 2025 – Jan 2026</code></summary>
-<br/>
-
-- Reviewed <b>100+ MB of daily network traffic</b> and system logs via Wireshark and Splunk SIEM, identifying 3+ anomalies per week for escalation.
-- Triaged <b>50+ security alerts per shift</b>, achieving over 60% false-positive suppression, and reverse-engineered attacker techniques into 5+ new SIEM detection rules.
-
 </details>
 
 <img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/divider.svg" width="100%" alt=""/>
 
-## 🚀 04 // Featured Systems
+## 🚀 02 // Flagship Systems Bento
+
+<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/bento_showcase.svg" width="100%" alt="Flagship Systems — CrabOS v1.0, Cybersicker, PromptShield & ARGUS, GuardRift & AURA"/>
+
+<br/>
 
 <div align="center">
 
@@ -194,6 +118,64 @@ class VrishinRamK:
 
 <img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/divider.svg" width="100%" alt=""/>
 
+## ⚙️ 03 // Technical Arsenal Constellation
+
+<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/skills_constellation.svg" width="100%" alt="Technical Arsenal Constellation — Cybersecurity, AI Security, Systems"/>
+
+<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/divider.svg" width="100%" alt=""/>
+
+## 💼 04 // Field Operations (5 Internships)
+
+<details open>
+<summary><b>🛡️ Cybersecurity Intern — DG Interns Hub</b> <code>Remote | Aug 2026 – Present</code></summary>
+<br/>
+
+- Analysed network traffic with <b>Wireshark deep packet capture</b>, dissecting DNS resolution, TCP handshakes, and TLS 1.3 sessions across <b>1,400+ packets</b>.
+- Performed reconnaissance and service enumeration via <b>Nmap</b>, fingerprinting operating systems and vulnerable legacy services on live endpoints.
+- Modeled <b>Layer 2/3 attack vectors</b> (ARP poisoning, TCP SYN flood DoS) and engineered defensive controls including Dynamic ARP Inspection (DAI) and 802.1X.
+
+</details>
+
+<details open>
+<summary><b>🤖 AI Fluency Intern — FlyRank Corp. (FlyRank.ai)</b> <code>Remote | Jul 2026 – Sep 2026</code></summary>
+<br/>
+
+- Developed and evaluated <b>agentic AI workflows</b>, LLM prompt architectures, and autonomous reasoning pipelines.
+- Designed benchmark suites and safety evaluations testing generative AI systems against <b>hallucination, prompt injection, and output drift</b>.
+
+</details>
+
+<details>
+<summary><b>🔐 Cybersecurity Intern — Virtual Works Lab (by Emogi)</b> <code>Remote | May 2026 – Jun 2026</code></summary>
+<br/>
+
+- Built <b>BruteShield</b>, a login-attempt control system enforcing progressive account lockout and real-time suspicious-IP flagging to block credential-stuffing attacks.
+- Hardened file security with an obfuscation/access-control utility using <b>layered XOR encryption</b> and role-based permissions across 3+ asset categories.
+- Shipped a <b>multi-threaded port scanner</b> covering a full Class-C subnet in under 30 seconds, cutting manual recon time by 70%.
+- Trained an <b>NLP email-threat classifier</b> (Random Forest + TF-IDF) on 10,000+ samples across 5 attack categories, achieving <b>92%+ precision</b>.
+
+</details>
+
+<details>
+<summary><b>⚡ Cybersecurity Intern — Thiranex</b> <code>Hybrid | Apr 2026 – May 2026</code></summary>
+<br/>
+
+- Authored 3+ Python security automation scripts replicating real-world attacks (credential spraying, privilege escalation, port exploitation), cutting manual detection effort by 40%.
+- Prototyped a log-analysis security agent correlating events across 5+ log sources to reduce mean-time-to-detect for critical anomalies.
+
+</details>
+
+<details>
+<summary><b>🔍 Cybersecurity Analyst Intern — Vetri Technologies</b> <code>Onsite | Dec 2025 – Jan 2026</code></summary>
+<br/>
+
+- Reviewed <b>100+ MB of daily network traffic</b> and system logs via Wireshark and Splunk SIEM, identifying 3+ anomalies per week for escalation.
+- Triaged <b>50+ security alerts per shift</b>, achieving over 60% false-positive suppression, and reverse-engineered attacker techniques into 5+ new SIEM detection rules.
+
+</details>
+
+<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/divider.svg" width="100%" alt=""/>
+
 ## 📰 05 // Research, Awards &amp; Certifications
 
 ### Publications
@@ -245,50 +227,7 @@ class VrishinRamK:
 
 <img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/divider.svg" width="100%" alt=""/>
 
-## ⚙️ 06 // Technical Arsenal
-
-<div align="center">
-
-### 🛡️ Cybersecurity, SOC &amp; Frameworks
-![SOC Analysis](https://img.shields.io/badge/SOC_Analysis-Alert_Triage-00FF88?style=for-the-badge)
-![Splunk](https://img.shields.io/badge/Splunk_SIEM-060B18?style=for-the-badge&logo=splunk&logoColor=00FF88)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-214A7B?style=for-the-badge)
-![Autopsy](https://img.shields.io/badge/Autopsy-DFIR-1E293B?style=for-the-badge)
-![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-DC2626?style=for-the-badge)
-![NIST](https://img.shields.io/badge/NIST_CSF_2.0-2563EB?style=for-the-badge)
-![OWASP](https://img.shields.io/badge/OWASP-Top_10_%26_LLM-F59E0B?style=for-the-badge)
-
-### 🤖 AI Security, Agents &amp; ML
-![LLM Security](https://img.shields.io/badge/LLM_Security-Red_Teaming-F43F5E?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-060B18?style=for-the-badge&logo=langchain&logoColor=00FF88)
-![Gemini](https://img.shields.io/badge/Gemini_2.5-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-060B18?style=for-the-badge&logo=ollama&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-RAG-FF6B35?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-### 🦀 Systems, Languages &amp; Web Stack
-![Rust](https://img.shields.io/badge/Rust-%23!%5Bno__std%5D-CE412B?style=for-the-badge&logo=rust&logoColor=white)
-![x86_64](https://img.shields.io/badge/x86__64-Assembly-1E1B4B?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-060B18?style=for-the-badge&logo=gnubash&logoColor=00FF88)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-060B18?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/divider.svg" width="100%" alt=""/>
-
-## 📊 07 // Live Telemetry &amp; Contribution Matrix
+## 📊 06 // Live Telemetry &amp; Contribution Matrix
 
 <div align="center">
 

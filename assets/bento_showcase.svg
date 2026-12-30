@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 318" width="1200" height="318" role="img" aria-label="Flagship Systems Bento Showcase — CrabOS, Cybersicker, PromptShield and ARGUS, GuardRift and AURA">
+  <defs>
+    <linearGradient id="bnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A16"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </linearGradient>
+    <linearGradient id="bCrab" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5733" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#FFB347" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="crestDock" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="crG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+    <linearGradient id="crCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="bSoc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="bDef" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="bRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="gCrab" cx="14%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#FF5733" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF5733" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gSoc" cx="14%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00FF88" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gDef" cx="14%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gRed" cx="14%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- CARD 1: CrabOS v1.0 (Exact Original Sculpted Crest Logo) -->
+  <g transform="translate(1, 1)">
+    <rect width="588" height="148" rx="18" fill="url(#bnBg)" stroke="url(#bCrab)" stroke-width="1.5"/>
+    <rect width="588" height="148" rx="18" fill="url(#gCrab)"/>
+    <rect x="24" y="28" width="92" height="92" rx="20" fill="url(#crestDock)" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.2"/>
+    <g transform="translate(32, 46) scale(0.47)">
+      <path d="M 46 68 L 16 74 L 22 81 L 49 75 Z" fill="url(#crG)"/>
+      <path d="M 50 78 L 22 90 L 30 96 L 56 84 Z" fill="url(#crG)" opacity="0.9"/>
+      <path d="M 58 87 L 38 104 L 48 107 L 66 91 Z" fill="url(#crG)" opacity="0.8"/>
+      <path d="M 114 68 L 144 74 L 138 81 L 111 75 Z" fill="url(#crG)"/>
+      <path d="M 110 78 L 138 90 L 130 96 L 104 84 Z" fill="url(#crG)" opacity="0.9"/>
+      <path d="M 102 87 L 122 104 L 112 107 L 94 91 Z" fill="url(#crG)" opacity="0.8"/>
+      <path d="M 42 54 C 14 44, 12 12, 38 6 C 30 16, 31 30, 46 38 C 50 32, 52 24, 50 16 C 60 28, 56 48, 42 54 Z" fill="url(#crG)"/>
+      <path d="M 118 54 C 146 44, 148 12, 122 6 C 130 16, 129 30, 114 38 C 110 32, 108 24, 110 16 C 100 28, 104 48, 118 54 Z" fill="url(#crG)"/>
+      <path d="M 80 28 C 106 28, 122 46, 118 68 C 114 86, 98 96, 80 96 C 62 96, 46 86, 42 68 C 38 46, 54 28, 80 28 Z" fill="url(#crG)"/>
+      <path d="M 57 52 L 80 39 L 103 52 L 97 59 L 80 49 L 63 59 Z" fill="#1E1B2E" opacity="0.82"/>
+      <path d="M 62 66 L 80 56 L 98 66 L 80 84 Z" fill="url(#crCore)"/>
+      <path d="M 70 67 L 80 61 L 90 67 L 80 76 Z" fill="#FFFFFF" opacity="0.45"/>
+    </g>
+    <text x="138" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FFB347">01 // BARE-METAL OS</text>
+    <text x="138" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF">CrabOS v1.0</text>
+    <text x="138" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Pure-Rust x86_64 kernel · FAT32 · Ring 3 ELF64 · Intel e1000</text>
+    <rect x="138" y="110" width="94" height="22" rx="6" fill="#0F172A" stroke="#FF5733" stroke-opacity="0.5"/>
+    <text x="185" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FFAB91">210 KB ELF</text>
+    <rect x="240" y="110" width="110" height="22" rx="6" fill="#0F172A" stroke="#FFB347" stroke-opacity="0.5"/>
+    <text x="295" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FFE082">0 Crates</text>
+    <rect x="358" y="110" width="128" height="22" rx="6" fill="#0F172A" stroke="#FF5733" stroke-opacity="0.5"/>
+    <text x="422" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">iOS-Style GUI</text>
+  </g>
+
+  <!-- CARD 2: Cybersicker -->
+  <g transform="translate(611, 1)">
+    <rect width="588" height="148" rx="18" fill="url(#bnBg)" stroke="url(#bSoc)" stroke-width="1.5"/>
+    <rect width="588" height="148" rx="18" fill="url(#gSoc)"/>
+    <rect x="24" y="28" width="92" height="92" rx="20" fill="#071821" stroke="url(#bSoc)" stroke-width="1.8"/>
+    <g transform="translate(70, 74)">
+      <circle r="27" fill="#00FF88" fill-opacity="0.08" stroke="#00FF88" stroke-width="2"/>
+      <circle r="16" fill="none" stroke="#00D4FF" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <path d="M0 0 L20 -16 A26 26 0 0 0 0 -27 Z" fill="#00FF88" fill-opacity="0.45">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4" fill="#FFFFFF"/>
+    </g>
+    <text x="138" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#00FF88">02 // AUTONOMOUS SOC</text>
+    <text x="138" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF">Cybersicker</text>
+    <text x="138" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Dual-core IoT SOC fusing Gemini agent + Keras autoencoder</text>
+    <rect x="138" y="110" width="108" height="22" rx="6" fill="#0F172A" stroke="#00FF88" stroke-opacity="0.5"/>
+    <text x="192" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7">Gemini 2.5</text>
+    <rect x="254" y="110" width="100" height="22" rx="6" fill="#0F172A" stroke="#00D4FF" stroke-opacity="0.5"/>
+    <text x="304" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#7DD3FC">LangChain</text>
+    <rect x="362" y="110" width="102" height="22" rx="6" fill="#0F172A" stroke="#00FF88" stroke-opacity="0.5"/>
+    <text x="413" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">NSL-KDD</text>
+  </g>
+
+  <!-- CARD 3: PromptShield & ARGUS -->
+  <g transform="translate(1, 169)">
+    <rect width="588" height="148" rx="18" fill="url(#bnBg)" stroke="url(#bDef)" stroke-width="1.5"/>
+    <rect width="588" height="148" rx="18" fill="url(#gDef)"/>
+    <rect x="24" y="28" width="92" height="92" rx="20" fill="#081428" stroke="url(#bDef)" stroke-width="1.8"/>
+    <g transform="translate(70, 74)">
+      <path d="M0 -28 L24 -14 L24 14 L0 28 L-24 14 L-24 -14 Z" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-width="2.2"/>
+      <path d="M-17 0 Q0 -13 17 0 Q0 13 -17 0 Z" fill="#050B18" stroke="#00FF88" stroke-width="2"/>
+      <circle r="5.5" fill="#00D4FF"/>
+      <circle r="2.2" fill="#FFFFFF"/>
+    </g>
+    <text x="138" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#38BDF8">03 // LLM DEFENSE SUITE</text>
+    <text x="138" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#FFFFFF">PromptShield &amp; ARGUS</text>
+    <text x="138" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Prompt injection middleware, PII redaction &amp; policy gateway</text>
+    <rect x="138" y="110" width="106" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="191" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#7DD3FC">0.69ms P95</text>
+    <rect x="252" y="110" width="128" height="22" rx="6" fill="#0F172A" stroke="#6366F1" stroke-opacity="0.5"/>
+    <text x="316" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#C7D2FE">OWASP LLM 10</text>
+    <rect x="388" y="110" width="90" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="433" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">FastAPI</text>
+  </g>
+
+  <!-- CARD 4: GuardRift & AURA -->
+  <g transform="translate(611, 169)">
+    <rect width="588" height="148" rx="18" fill="url(#bnBg)" stroke="url(#bRed)" stroke-width="1.5"/>
+    <rect width="588" height="148" rx="18" fill="url(#gRed)"/>
+    <rect x="24" y="28" width="92" height="92" rx="20" fill="#1C0C1A" stroke="url(#bRed)" stroke-width="1.8"/>
+    <g transform="translate(70, 74)">
+      <circle r="24" fill="none" stroke="#F43F5E" stroke-width="2" stroke-dasharray="10 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="12" fill="#FB923C" fill-opacity="0.18" stroke="#FB923C" stroke-width="1.8"/>
+      <path d="M0 -30 V-18 M0 18 V30 M-30 0 H-18 M18 0 H30" stroke="#F43F5E" stroke-width="2.2" stroke-linecap="round"/>
+      <polygon points="0,-6 6,0 0,6 -6,0" fill="#FFFFFF"/>
+    </g>
+    <text x="138" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FB7185">04 // AI RED TEAMING</text>
+    <text x="138" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#FFFFFF">GuardRift &amp; AURA</text>
+    <text x="138" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Jailbreak eval suite, multi-turn probing &amp; regression diffs</text>
+    <rect x="138" y="110" width="102" height="22" rx="6" fill="#0F172A" stroke="#F43F5E" stroke-opacity="0.5"/>
+    <text x="189" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FDA4AF">41 Vectors</text>
+    <rect x="248" y="110" width="114" height="22" rx="6" fill="#0F172A" stroke="#FB923C" stroke-opacity="0.5"/>
+    <text x="305" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FDBA74">5 Strategies</text>
+    <rect x="370" y="110" width="112" height="22" rx="6" fill="#0F172A" stroke="#F43F5E" stroke-opacity="0.5"/>
+    <text x="426" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">LLM Judge</text>
+  </g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Technical Arsenal Constellation — Cybersecurity, AI Security and Systems">
+  <defs>
+    <linearGradient id="skBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A16"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </linearGradient>
+    <linearGradient id="bridge1" gradientUnits="userSpaceOnUse" x1="377" y1="0" x2="412" y2="0">
+      <stop offset="0%" stop-color="#00FF88"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+    <linearGradient id="bridge2" gradientUnits="userSpaceOnUse" x1="788" y1="0" x2="823" y2="0">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Animated signal bridges connecting pillars -->
+  <line x1="377" y1="124" x2="412" y2="124" stroke="url(#bridge1)" stroke-width="2.2" stroke-dasharray="6 4">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+  <line x1="788" y1="124" x2="823" y2="124" stroke="url(#bridge2)" stroke-width="2.2" stroke-dasharray="6 4">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+  <circle cx="394.5" cy="124" r="4" fill="#00D4FF">
+    <animate attributeName="r" values="3.2;5;3.2" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="805.5" cy="124" r="4" fill="#818CF8">
+    <animate attributeName="r" values="3.2;5;3.2" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="1" y="10" width="376" height="228" rx="18" fill="url(#skBg)" stroke="#00FF88" stroke-opacity="0.58" stroke-width="1.5"/>
+  <rect x="21" y="28" width="90" height="20" rx="10" fill="#00FF88" fill-opacity="0.14" stroke="#00FF88" stroke-opacity="0.5"/>
+  <text x="66" y="42" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#00FF88">PILLAR 01</text>
+  <text x="23" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">CYBERSECURITY &amp; SOC</text>
+  <line x1="23" y1="86" x2="355" y2="86" stroke="#00FF88" stroke-opacity="0.24" stroke-width="1"/>
+  <rect x="50.0" y="98" width="109" height="32" rx="8" fill="#0B162C" stroke="#00FF88" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="104.5" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Splunk SIEM</text>
+    <rect x="169.0" y="98" width="94" height="32" rx="8" fill="#0B162C" stroke="#00FF88" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="216.0" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Wireshark</text>
+    <rect x="273.0" y="98" width="55" height="32" rx="8" fill="#0B162C" stroke="#00FF88" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="300.5" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Nmap</text>
+    <rect x="38.0" y="142" width="102" height="32" rx="8" fill="#0B162C" stroke="#00FF88" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="89.0" y="162.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Kali Linux</text>
+    <rect x="150.0" y="142" width="117" height="32" rx="8" fill="#0B162C" stroke="#00FF88" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="208.5" y="162.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Autopsy DFIR</text>
+    <rect x="277.0" y="142" width="63" height="32" rx="8" fill="#0B162C" stroke="#00FF88" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="308.5" y="162.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">OWASP</text>
+    <rect x="15.0" y="186" width="117" height="32" rx="8" fill="#0B162C" stroke="#00FF88" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="73.5" y="206.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">MITRE ATT&amp;CK</text>
+    <rect x="142.0" y="186" width="117" height="32" rx="8" fill="#0B162C" stroke="#00FF88" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="200.5" y="206.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">NIST CSF 2.0</text>
+    <rect x="269.0" y="186" width="94" height="32" rx="8" fill="#0B162C" stroke="#00FF88" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="316.0" y="206.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">ISO 27001</text>
+  <rect x="412" y="10" width="376" height="228" rx="18" fill="url(#skBg)" stroke="#00D4FF" stroke-opacity="0.58" stroke-width="1.5"/>
+  <rect x="432" y="28" width="90" height="20" rx="10" fill="#00D4FF" fill-opacity="0.14" stroke="#00D4FF" stroke-opacity="0.5"/>
+  <text x="477" y="42" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#00D4FF">PILLAR 02</text>
+  <text x="434" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">AI SECURITY &amp; AGENTS</text>
+  <line x1="434" y1="86" x2="766" y2="86" stroke="#00D4FF" stroke-opacity="0.24" stroke-width="1"/>
+  <rect x="449.5" y="98" width="117" height="32" rx="8" fill="#0B162C" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="508.0" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">LLM Red Team</text>
+    <rect x="576.5" y="98" width="94" height="32" rx="8" fill="#0B162C" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="623.5" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">LangChain</text>
+    <rect x="680.5" y="98" width="70" height="32" rx="8" fill="#0B162C" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="715.5" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Ollama</text>
+    <rect x="445.0" y="142" width="102" height="32" rx="8" fill="#0B162C" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="496.0" y="162.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Gemini 2.5</text>
+    <rect x="557.0" y="142" width="102" height="32" rx="8" fill="#0B162C" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="608.0" y="162.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Claude API</text>
+    <rect x="669.0" y="142" width="86" height="32" rx="8" fill="#0B162C" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="712.0" y="162.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">ChromaDB</text>
+    <rect x="433.5" y="186" width="94" height="32" rx="8" fill="#0B162C" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="480.5" y="206.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">FAISS RAG</text>
+    <rect x="537.5" y="186" width="102" height="32" rx="8" fill="#0B162C" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="588.5" y="206.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">TensorFlow</text>
+    <rect x="649.5" y="186" width="117" height="32" rx="8" fill="#0B162C" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="708.0" y="206.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Scikit-learn</text>
+  <rect x="823" y="10" width="376" height="228" rx="18" fill="url(#skBg)" stroke="#818CF8" stroke-opacity="0.58" stroke-width="1.5"/>
+  <rect x="843" y="28" width="90" height="20" rx="10" fill="#818CF8" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.5"/>
+  <text x="888" y="42" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#818CF8">PILLAR 03</text>
+  <text x="845" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">SYSTEMS &amp; FULL-STACK</text>
+  <line x1="845" y1="86" x2="1177" y2="86" stroke="#818CF8" stroke-opacity="0.24" stroke-width="1"/>
+  <rect x="860.5" y="98" width="109" height="32" rx="8" fill="#0B162C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="915.0" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Rust no_std</text>
+    <rect x="979.5" y="98" width="102" height="32" rx="8" fill="#0B162C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="1030.5" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">x86_64 ASM</text>
+    <rect x="1091.5" y="98" width="70" height="32" rx="8" fill="#0B162C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="1126.5" y="118.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Python</text>
+    <rect x="860.0" y="142" width="78" height="32" rx="8" fill="#0B162C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="899.0" y="162.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">FastAPI</text>
+    <rect x="948.0" y="142" width="102" height="32" rx="8" fill="#0B162C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="999.0" y="162.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">TypeScript</text>
+    <rect x="1060.0" y="142" width="102" height="32" rx="8" fill="#0B162C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="1111.0" y="162.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Next.js 16</text>
+    <rect x="884.0" y="186" width="86" height="32" rx="8" fill="#0B162C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="927.0" y="206.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">React 19</text>
+    <rect x="980.0" y="186" width="70" height="32" rx="8" fill="#0B162C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="1015.0" y="206.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">Docker</text>
+    <rect x="1060.0" y="186" width="78" height="32" rx="8" fill="#0B162C" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="1099.0" y="206.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#E2E8F0">MongoDB</text>
+</svg>
