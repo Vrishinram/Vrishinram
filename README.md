@@ -137,6 +137,9 @@ class VrishinRamK:
 
 <div align="center">
 
+<a href="https://github.com/Vrishinram/CrabOS">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=CrabOS&theme=chartreuse-dark&hide_border=true&description_lines_count=3" />
+</a>
 <a href="https://github.com/Vrishinram/PromptShield">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=PromptShield&theme=chartreuse-dark&hide_border=true&description_lines_count=3" />
 </a>
@@ -163,6 +166,19 @@ class VrishinRamK:
 </a>
 
 </div>
+
+### 🦀 CrabOS v1.0 — Pure-Rust x86_64 Bare-Metal OS
+![Rust](https://img.shields.io/badge/Rust-%23!%5Bno__std%5D-CE412B?style=for-the-badge&logo=rust&logoColor=white) ![x86_64](https://img.shields.io/badge/Arch-x86__64-1E1B4B?style=for-the-badge) ![Kernel](https://img.shields.io/badge/Kernel-210_KB_ELF-FF5733?style=for-the-badge) ![Zero Crates](https://img.shields.io/badge/Dependencies-Zero-00FF88?style=for-the-badge)
+
+Zero-dependency 64-bit x86_64 operating system written from scratch in pure `#![no_std]` Rust — featuring persistent FAT32 disk storage, hardware-isolated Ring 3 ELF64 binaries, Intel e1000 networking (ARP/IPv4/ICMP), CMOS RTC, and an iOS-style 1024x768x32 Glassmorphism Desktop UI. Verified live on QEMU and Oracle VM VirtualBox 7.2.
+
+<p align="left">
+  <a href="https://github.com/Vrishinram/CrabOS" target="_blank">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+  </a>
+</p>
+
+---
 
 ### 🛡️ PromptShield — Defensive AI Security Middleware
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![OWASP](https://img.shields.io/badge/OWASP-LLM_Top_10-blue?style=for-the-badge&logo=owasp)
