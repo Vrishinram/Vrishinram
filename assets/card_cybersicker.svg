@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 148" width="588" height="148" role="img" aria-label="Cybersicker — Autonomous Agentic AI SOC">
+  <defs>
+    <linearGradient id="bnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A16"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </linearGradient>
+    <linearGradient id="bdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0.52"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="14%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00FF88" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crestDock" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="crG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+    <linearGradient id="crCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="586" height="146" rx="18" fill="url(#bnBg)" stroke="url(#bdGrad)" stroke-width="1.6"/>
+  <rect x="1" y="1" width="586" height="146" rx="18" fill="url(#gGlow)"/>
+  <text x="564" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#00FF88" fill-opacity="0.85">OPEN REPO ↗</text>
+  <rect x="24" y="28" width="92" height="92" rx="20" fill="#071821" stroke="url(#bdGrad)" stroke-width="1.8"/>
+  <g transform="translate(70, 74)">
+    <circle r="27" fill="#00FF88" fill-opacity="0.08" stroke="#00FF88" stroke-width="2"/>
+    <circle r="16" fill="none" stroke="#00D4FF" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <path d="M0 0 L20 -16 A26 26 0 0 0 0 -27 Z" fill="#00FF88" fill-opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <circle r="4" fill="#FFFFFF"/>
+  </g>
+  <text x="138" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#00FF88">02 // AUTONOMOUS SOC</text>
+  <text x="138" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF">Cybersicker</text>
+  <text x="138" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Dual-core IoT SOC fusing Gemini agent + Keras autoencoder</text>
+  <rect x="138" y="110" width="106" height="22" rx="6" fill="#0F172A" stroke="#00FF88" stroke-opacity="0.5"/>
+  <text x="191" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7">Gemini 2.5</text>
+  <rect x="252" y="110" width="98" height="22" rx="6" fill="#0F172A" stroke="#00D4FF" stroke-opacity="0.5"/>
+  <text x="301" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#7DD3FC">LangChain</text>
+  <rect x="358" y="110" width="98" height="22" rx="6" fill="#0F172A" stroke="#00FF88" stroke-opacity="0.5"/>
+  <text x="407" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">NSL-KDD</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 148" width="588" height="148" role="img" aria-label="GuardRift and AURA — AI Red Teaming">
+  <defs>
+    <linearGradient id="bnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A16"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </linearGradient>
+    <linearGradient id="bdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0.52"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="14%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crestDock" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="crG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+    <linearGradient id="crCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="586" height="146" rx="18" fill="url(#bnBg)" stroke="url(#bdGrad)" stroke-width="1.6"/>
+  <rect x="1" y="1" width="586" height="146" rx="18" fill="url(#gGlow)"/>
+  <text x="564" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#F43F5E" fill-opacity="0.85">OPEN REPO ↗</text>
+  <rect x="24" y="28" width="92" height="92" rx="20" fill="#1C0C1A" stroke="url(#bdGrad)" stroke-width="1.8"/>
+  <g transform="translate(70, 74)">
+    <circle r="24" fill="none" stroke="#F43F5E" stroke-width="2" stroke-dasharray="10 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="12" fill="#FB923C" fill-opacity="0.18" stroke="#FB923C" stroke-width="1.8"/>
+    <path d="M0 -30 V-18 M0 18 V30 M-30 0 H-18 M18 0 H30" stroke="#F43F5E" stroke-width="2.2" stroke-linecap="round"/>
+    <polygon points="0,-6 6,0 0,6 -6,0" fill="#FFFFFF"/>
+  </g>
+  <text x="138" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FB7185">04 // AI RED TEAMING</text>
+  <text x="138" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#FFFFFF">GuardRift &amp; AURA</text>
+  <text x="138" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Jailbreak eval suite, multi-turn probing &amp; regression diffs</text>
+  <rect x="138" y="110" width="102" height="22" rx="6" fill="#0F172A" stroke="#F43F5E" stroke-opacity="0.5"/>
+  <text x="189" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FDA4AF">41 Vectors</text>
+  <rect x="248" y="110" width="112" height="22" rx="6" fill="#0F172A" stroke="#FB923C" stroke-opacity="0.5"/>
+  <text x="304" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FDBA74">5 Strategies</text>
+  <rect x="368" y="110" width="108" height="22" rx="6" fill="#0F172A" stroke="#F43F5E" stroke-opacity="0.5"/>
+  <text x="422" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">LLM Judge</text>
+</svg>

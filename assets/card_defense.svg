@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 148" width="588" height="148" role="img" aria-label="PromptShield and ARGUS — LLM Defense Suite">
+  <defs>
+    <linearGradient id="bnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A16"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </linearGradient>
+    <linearGradient id="bdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.52"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="14%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crestDock" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="crG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+    <linearGradient id="crCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="586" height="146" rx="18" fill="url(#bnBg)" stroke="url(#bdGrad)" stroke-width="1.6"/>
+  <rect x="1" y="1" width="586" height="146" rx="18" fill="url(#gGlow)"/>
+  <text x="564" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#38BDF8" fill-opacity="0.85">OPEN REPO ↗</text>
+  <rect x="24" y="28" width="92" height="92" rx="20" fill="#081428" stroke="url(#bdGrad)" stroke-width="1.8"/>
+  <g transform="translate(70, 74)">
+    <path d="M0 -28 L24 -14 L24 14 L0 28 L-24 14 L-24 -14 Z" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-width="2.2"/>
+    <path d="M-17 0 Q0 -13 17 0 Q0 13 -17 0 Z" fill="#050B18" stroke="#00FF88" stroke-width="2"/>
+    <circle r="5.5" fill="#00D4FF"/>
+    <circle r="2.2" fill="#FFFFFF"/>
+  </g>
+  <text x="138" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#38BDF8">03 // LLM DEFENSE SUITE</text>
+  <text x="138" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#FFFFFF">PromptShield &amp; ARGUS</text>
+  <text x="138" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Prompt injection middleware, PII redaction &amp; policy gateway</text>
+  <rect x="138" y="110" width="104" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="190" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#7DD3FC">0.69ms P95</text>
+  <rect x="250" y="110" width="124" height="22" rx="6" fill="#0F172A" stroke="#6366F1" stroke-opacity="0.5"/>
+  <text x="312" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#C7D2FE">OWASP LLM 10</text>
+  <rect x="382" y="110" width="88" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="426" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">FastAPI</text>
+</svg>

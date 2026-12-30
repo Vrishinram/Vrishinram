@@ -58,44 +58,22 @@ class VrishinRamK:
 
 ## 🚀 02 // Flagship Systems Bento
 
-<img src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/bento_showcase.svg" width="100%" alt="Flagship Systems — CrabOS v1.0, Cybersicker, PromptShield & ARGUS, GuardRift & AURA"/>
-
-<br/>
-
 <div align="center">
 
 <a href="https://github.com/Vrishinram/CrabOS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=CrabOS&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&icon_color=00D4FF&border_color=1E293B&description_lines_count=3" alt="CrabOS"/>
+  <img width="49%" src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/card_crabos.svg" alt="CrabOS v1.0 — Pure-Rust x86_64 Bare-Metal OS"/>
 </a>
 <a href="https://github.com/Vrishinram/Cybersicker">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=Cybersicker&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&icon_color=00D4FF&border_color=1E293B&description_lines_count=3" alt="Cybersicker"/>
+  <img width="49%" src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/card_cybersicker.svg" alt="Cybersicker — Autonomous Agentic AI SOC"/>
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Vrishinram/PromptShield">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=PromptShield&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&icon_color=00D4FF&border_color=1E293B&description_lines_count=3" alt="PromptShield"/>
+  <img width="49%" src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/card_defense.svg" alt="PromptShield & ARGUS — LLM Defense Suite"/>
 </a>
-<a href="https://github.com/Vrishinram/ARGUS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=ARGUS&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&icon_color=00D4FF&border_color=1E293B&description_lines_count=3" alt="ARGUS"/>
-</a>
-
-<br/>
-
 <a href="https://github.com/Vrishinram/GuardRift">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=GuardRift&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&icon_color=00D4FF&border_color=1E293B&description_lines_count=3" alt="GuardRift"/>
-</a>
-<a href="https://github.com/Vrishinram/AURA">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=AURA&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&icon_color=00D4FF&border_color=1E293B&description_lines_count=3" alt="AURA"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/Vrishinram/IGLOO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=IGLOO&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&icon_color=00D4FF&border_color=1E293B&description_lines_count=3" alt="IGLOO"/>
-</a>
-<a href="https://github.com/Vrishinram/cinematic-portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vrishinram&repo=cinematic-portfolio&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&icon_color=00D4FF&border_color=1E293B&description_lines_count=3" alt="Cinematic 3D Portfolio"/>
+  <img width="49%" src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/card_redteam.svg" alt="GuardRift & AURA — AI Red Teaming"/>
 </a>
 
 </div>
@@ -231,8 +209,7 @@ class VrishinRamK:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vrishinram&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&icon_color=00D4FF&border_color=1E293B&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vrishinram&bg_color=060B18&title_color=00FF88&text_color=CBD5E1&border_color=1E293B&layout=compact" alt="Top Languages"/>
+<img width="100%" src="https://raw.githubusercontent.com/Vrishinram/Vrishinram/main/assets/telemetry_stats.svg" alt="GitHub Core Telemetry & Language Distribution Matrix"/>
 
 <br/><br/>
 

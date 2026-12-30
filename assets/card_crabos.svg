@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 148" width="588" height="148" role="img" aria-label="CrabOS v1.0 — Pure-Rust x86_64 Bare-Metal OS">
+  <defs>
+    <linearGradient id="bnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A16"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </linearGradient>
+    <linearGradient id="bdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5733" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FFB347" stop-opacity="0.52"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="14%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5733" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FF5733" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crestDock" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="crG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+    <linearGradient id="crCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="586" height="146" rx="18" fill="url(#bnBg)" stroke="url(#bdGrad)" stroke-width="1.6"/>
+  <rect x="1" y="1" width="586" height="146" rx="18" fill="url(#gGlow)"/>
+  <text x="564" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1" fill="#FF5733" fill-opacity="0.85">OPEN REPO ↗</text>
+  <rect x="24" y="28" width="92" height="92" rx="20" fill="url(#crestDock)" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.2"/>
+  <g transform="translate(32, 46) scale(0.47)">
+    <path d="M 46 68 L 16 74 L 22 81 L 49 75 Z" fill="url(#crG)"/>
+    <path d="M 50 78 L 22 90 L 30 96 L 56 84 Z" fill="url(#crG)" opacity="0.9"/>
+    <path d="M 58 87 L 38 104 L 48 107 L 66 91 Z" fill="url(#crG)" opacity="0.8"/>
+    <path d="M 114 68 L 144 74 L 138 81 L 111 75 Z" fill="url(#crG)"/>
+    <path d="M 110 78 L 138 90 L 130 96 L 104 84 Z" fill="url(#crG)" opacity="0.9"/>
+    <path d="M 102 87 L 122 104 L 112 107 L 94 91 Z" fill="url(#crG)" opacity="0.8"/>
+    <path d="M 42 54 C 14 44, 12 12, 38 6 C 30 16, 31 30, 46 38 C 50 32, 52 24, 50 16 C 60 28, 56 48, 42 54 Z" fill="url(#crG)"/>
+    <path d="M 118 54 C 146 44, 148 12, 122 6 C 130 16, 129 30, 114 38 C 110 32, 108 24, 110 16 C 100 28, 104 48, 118 54 Z" fill="url(#crG)"/>
+    <path d="M 80 28 C 106 28, 122 46, 118 68 C 114 86, 98 96, 80 96 C 62 96, 46 86, 42 68 C 38 46, 54 28, 80 28 Z" fill="url(#crG)"/>
+    <path d="M 57 52 L 80 39 L 103 52 L 97 59 L 80 49 L 63 59 Z" fill="#1E1B2E" opacity="0.82"/>
+    <path d="M 62 66 L 80 56 L 98 66 L 80 84 Z" fill="url(#crCore)"/>
+    <path d="M 70 67 L 80 61 L 90 67 L 80 76 Z" fill="#FFFFFF" opacity="0.45"/>
+  </g>
+  <text x="138" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FFB347">01 // BARE-METAL OS</text>
+  <text x="138" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF">CrabOS v1.0</text>
+  <text x="138" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Pure-Rust x86_64 kernel · FAT32 · Ring 3 ELF64 · Intel e1000</text>
+  <rect x="138" y="110" width="96" height="22" rx="6" fill="#0F172A" stroke="#FF5733" stroke-opacity="0.5"/>
+  <text x="186" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FFAB91">210 KB ELF</text>
+  <rect x="242" y="110" width="90" height="22" rx="6" fill="#0F172A" stroke="#FFB347" stroke-opacity="0.5"/>
+  <text x="287" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FFE082">0 Crates</text>
+  <rect x="340" y="110" width="124" height="22" rx="6" fill="#0F172A" stroke="#FF5733" stroke-opacity="0.5"/>
+  <text x="402" y="125" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">iOS-Style GUI</text>
+</svg>
