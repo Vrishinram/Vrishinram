@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation">
+  <defs>
+    <linearGradient id="divLine" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="1180" y2="0">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00FF88" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="12" x2="1180" y2="12" stroke="url(#divLine)" stroke-width="1.6"/>
+  <rect x="-120" y="10.5" width="120" height="3" rx="1.5" fill="url(#pulseGrad)">
+    <animate attributeName="x" from="-120" to="1200" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Symmetric cyber ticks -->
+  <g stroke="#00D4FF" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round">
+    <line x1="556" y1="7" x2="556" y2="17"/>
+    <line x1="572" y1="9" x2="572" y2="15"/>
+    <line x1="628" y1="9" x2="628" y2="15"/>
+    <line x1="644" y1="7" x2="644" y2="17"/>
+  </g>
+  <!-- Glowing center diamond node -->
+  <polygon points="600,4 608,12 600,20 592,12" fill="#060D1E" stroke="#00FF88" stroke-width="1.8"/>
+  <circle cx="600" cy="12" r="2.2" fill="#00D4FF"/>
+</svg>
